@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2f5d50">
+  <title>开口说英语 · 850 基础词与小麦研究语块</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <button id="menuBtn" class="menu-btn" type="button" aria-label="打开目录">☰</button>
+    <div class="brand">
+      <div class="brand-mark">EN</div>
+      <div>
+        <h1>开口说英语</h1>
+        <p>FIELD NOTES · 850 基础词 + 75 小麦研究语块</p>
+      </div>
+    </div>
+    <div class="searchbox">
+      <span class="search-icon">⌕</span>
+      <input id="searchInput" type="search" placeholder="搜索语块、基础词、中文或例句…" autocomplete="off" spellcheck="false">
+      <button id="clearSearch" class="icon-btn" type="button" title="清除">✕</button>
+      <div id="searchResults" class="search-results hidden"></div>
+    </div>
+    <div class="top-actions">
+      <span class="voice-badge" title="每条英文都由微软神经语音 en-GB-RyanNeural 生成">🎧 真人语音</span>
+      <a href="#/favorites" class="top-btn" title="待复习语块">★ <span>待复习</span></a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-progress">
+        <div class="sp-row"><span>学习进度</span><span id="progressText">0 / 925</span></div>
+        <div class="sp-bar"><div id="progressBar"></div></div>
+      </div>
+      <nav id="nav" class="nav" aria-label="手册目录"></nav>
+    </aside>
+    <div id="navOverlay" class="nav-overlay"></div>
+    <main class="main">
+      <div id="content" class="content">
+        <div class="loading">正在加载手册…</div>
+      </div>
+    </main>
+  </div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
